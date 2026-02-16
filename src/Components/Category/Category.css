@@ -1,0 +1,137 @@
+.Category{
+        margin-top: 40px;
+    margin-bottom: 40px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.Category h1{
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+}
+
+.Category ul{
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.Category ul li{
+    background-color: rgb(190, 194, 198);
+    width: 150px;
+    height: auto;
+    border-radius: 10px;
+    padding: 10px;
+    list-style: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.Category ul li img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    cursor: pointer;
+    
+}
+
+.Category ul li p{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+}
+
+.Arrival{
+    margin-top: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.Arrival h1{
+    margin-top: 40px;
+    margin-bottom: 40px;
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+}
+
+.Arrival ul{
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    
+
+}
+
+.Arrival ul li{
+    background-color: rgb(190, 194, 198);
+    width: 350px;
+    height: auto;
+    border-radius: 10px;
+    padding: 10px;
+    list-style: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(240, 231, 231);
+}   
+
+.Arrival ul li .heading{
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(154, 145, 145);
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.Arrival ul li .desc{
+    font-size: 14px;
+    color: rgb(56, 45, 45);
+    margin-bottom: 10px;
+}
+
+.Arrival ul li img{
+    width: 150px;
+    height: 100px;
+    margin-left: 80px;
+    margin-top: 10px;
+    
+}   
+
+.Arrival ul .bottom{
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+}  
+
+.Arrival ul .bottom p{
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: black;
+}
+.Arrival ul .bottom img{
+    width: 30px;
+    height: 30px;
+margin-right: 10px;
+cursor: pointer;
+margin-bottom: 10px;}
+
+
+    

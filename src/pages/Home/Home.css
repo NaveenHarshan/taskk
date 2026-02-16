@@ -1,0 +1,67 @@
+.Home {
+  width: 100%;
+  height: auto;
+}
+
+.Home .banner Img {
+  width: 100%;
+  height: 600px;
+  position: relative;
+}
+
+.banner .search-content {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  color: white;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  transform: translate(-50%, -50%);
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.Home input {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  height: 40px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.Home button {
+  position: absolute;
+  top: 51.5%;
+  left: 72%;
+  transform: translate(-50%, -50%);
+  width: 40px;
+  height: 35px;
+  background-color: #19690a;
+  color: white;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.Home button .search-icon {
+  position: absolute;
+
+  width: 30px;
+  height: 30px;
+
+  top: 3px;
+  left: 5px;
+
+  color: white;
+
+  padding: 2px;
+}
+
+.Home button .search-icon:hover{
+    border: none;
+}

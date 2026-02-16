@@ -1,0 +1,61 @@
+.Navbar{
+    display: flex;
+    justify-content: space-between;  
+    align-items: center;
+    height: 60px;  
+    width: 100%;
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.Navbar img{
+    width: 250px;
+    height: 80px;
+}
+
+.Navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.Navbar ul li{
+    padding-left: 20px;
+    font-size: 15px;
+    font-weight: 100;
+    cursor: pointer;
+    
+}
+
+.Navbar ul li span{
+   width: 20px;
+   height: 20px;
+   font-weight: -100;
+    margin-left: 5px;
+    font-size: 20px;
+
+}
+
+.Navbar .right{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.Navbar .right img{
+    width: 15px;
+    height: 15px;
+    cursor: pointer;
+}
+
+.Navbar .right button{
+    width: 120px;
+    height: 30px;
+    padding: 5px 10px;
+    margin-right: 10px;
+    background-color: #19690a;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
